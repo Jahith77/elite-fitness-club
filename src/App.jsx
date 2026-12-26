@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 
 import { motion } from "framer-motion";
-import GymEnvironment from "./components/GymEnvironment";
+import GymEnvironment from "./Components/GymEnvironment";
 import "./App.css";
 
 const programs = [
